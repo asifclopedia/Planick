@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg" android:orientation="vertical">
+
+    <TextView android:id="@+id/tvHeader" style="@style/Header" />
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/border" />
+
+    <ViewFlipper android:id="@+id/flipper"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <include layout="@layout/tab_dash" />
+        <include layout="@layout/tab_issues" />
+        <include layout="@layout/tab_cal" />
+        <include layout="@layout/tab_notes" />
+    </ViewFlipper>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/border" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:background="@color/card">
+        <TextView android:id="@+id/tab0" style="@style/Tab" />
+        <TextView android:id="@+id/tab1" style="@style/Tab" />
+        <TextView android:id="@+id/tab2" style="@style/Tab" />
+        <TextView android:id="@+id/tab3" style="@style/Tab" />
+    </LinearLayout>
+</LinearLayout>
