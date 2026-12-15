@@ -12,14 +12,20 @@
         <item name="android:windowLightNavigationBar">true</item>
     </style>
 
-    <style name="Header">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:padding">16dp</item>
-        <item name="android:textSize">13sp</item>
-        <item name="android:fontFamily">monospace</item>
-        <item name="android:letterSpacing">0.15</item>
-        <item name="android:textColor">@color/muted</item>
+    <style name="SheetAnim">
+        <item name="android:windowEnterAnimation">@anim/slide_up</item>
+        <item name="android:windowExitAnimation">@anim/slide_down</item>
+    </style>
+
+    <style name="SheetTheme" parent="Theme.Material3.DayNight.Dialog">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorSurface">@color/card</item>
+        <item name="colorOnSurface">@color/text</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowAnimationStyle">@style/SheetAnim</item>
+        <item name="android:backgroundDimEnabled">true</item>
     </style>
 
     <style name="Tab">
@@ -27,7 +33,8 @@
         <item name="android:layout_height">52dp</item>
         <item name="android:layout_weight">1</item>
         <item name="android:gravity">center</item>
-        <item name="android:textSize">13sp</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:maxLines">1</item>
         <item name="android:fontFamily">sans-serif-medium</item>
         <item name="android:textColor">@color/muted</item>
         <item name="android:clickable">true</item>

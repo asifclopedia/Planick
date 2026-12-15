@@ -3,29 +3,14 @@
     android:layout_width="match_parent" android:layout_height="match_parent">
     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
         android:orientation="vertical" android:padding="16dp">
-
-        <TextView android:id="@+id/tvToday" style="@style/Label" android:layout_marginTop="0dp" />
-        <TextView android:id="@+id/tvOverall" android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:fontFamily="monospace" android:textSize="44sp" android:textColor="@color/text" />
-        <TextView android:id="@+id/tvOverallSub" android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:fontFamily="monospace" android:textSize="12sp" android:textColor="@color/muted" />
-
-        <TextView style="@style/Label" android:text="BY SUBJECT (TARGET 75%)" />
+        <LinearLayout android:id="@+id/heroCard" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/bg_card" android:padding="16dp"
+            android:elevation="3dp" />
+        <TextView style="@style/Label" android:text="QUICK ACTIONS" />
+        <LinearLayout android:id="@+id/quickGrid" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:layout_marginLeft="-4dp" android:layout_marginRight="-4dp" />
+        <TextView style="@style/Label" android:text="SUBJECTS · TARGET 75%" />
         <LinearLayout android:id="@+id/subjectList" android:layout_width="match_parent"
             android:layout_height="wrap_content" android:orientation="vertical" />
-
-        <TextView android:id="@+id/btnToday" style="@style/Btn" android:text="Update today's attendance" />
-        <TextView android:id="@+id/btnPerms" style="@style/BtnAlt" android:text="Grant permissions &amp; exact alarms" />
-
-        <TextView style="@style/Label" android:text="CAMPUS" />
-        <TextView android:id="@+id/tvCampus" android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:fontFamily="monospace" android:textSize="13sp" android:textColor="@color/text" />
-        <TextView android:id="@+id/btnHere" style="@style/BtnAlt" android:text="Use current location as campus" />
-        <TextView android:id="@+id/btnCampus" style="@style/BtnAlt" android:text="Edit latitude / longitude / radius" />
-
-        <TextView style="@style/Label" android:text="WEEKLY TIMETABLE (TAP A CLASS TO DELETE)" />
-        <LinearLayout android:id="@+id/slotList" android:layout_width="match_parent"
-            android:layout_height="wrap_content" android:orientation="vertical" />
-        <TextView android:id="@+id/btnAddSlot" style="@style/Btn" android:text="+ Add class" />
     </LinearLayout>
 </ScrollView>
